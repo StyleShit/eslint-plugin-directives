@@ -1,12 +1,12 @@
 {
-	"name": "create-typescript-package",
-	"description": "A template project for developing & publishing TypeScript packages",
+	"name": "eslint-plugin-directives",
+	"description": "An ESLint plugin for js/ts directives",
 	"version": "0.0.0",
 	"author": "StyleShit",
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/StyleShit/create-typescript-package"
+		"url": "https://github.com/StyleShit/eslint-plugin-directives"
 	},
 	"type": "module",
 	"main": "dist/index.cjs",
@@ -48,7 +48,16 @@
 		"prettier": "^3.3.3",
 		"tsup": "^8.2.4",
 		"typescript": "^5.5.4",
-		"typescript-eslint": "^8.1.0",
+		"typescript-eslint": "^8.46.2",
 		"vitest": "^2.0.5"
+	},
+	"dependencies": {
+		"@eslint/core": "^0.13.0",
+		"@typescript-eslint/utils": "^8.46.2"
+	},
+	"peerDependencies": {
+		"@typescript-eslint/parser": "^8.46.2",
+		"eslint": "^9.9.0",
+		"typescript": "^5.5.4"
 	}
 }
