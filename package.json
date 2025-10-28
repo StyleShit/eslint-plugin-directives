@@ -33,17 +33,17 @@
 		"lint": "concurrently -n eslint,tsc -c magenta,blue 'eslint ./' 'tsc'",
 		"format": "prettier --write ./",
 		"format:check": "prettier --check ./",
-		"build": "tsup src/index.ts --format cjs,esm --dts",
+		"build": "tsup",
 		"release": "npm run build && changeset publish"
 	},
 	"devDependencies": {
 		"@changesets/cli": "^2.27.7",
-		"@eslint/js": "^9.9.0",
-		"@types/eslint__js": "^8.42.3",
+		"@eslint/js": "^9.38.0",
 		"@types/node": "^22.4.1",
+		"@typescript-eslint/rule-tester": "^8.46.2",
 		"@vitest/coverage-v8": "^2.0.5",
 		"concurrently": "^8.2.2",
-		"eslint": "^9.9.0",
+		"eslint": "^9.38.0",
 		"globals": "^15.9.0",
 		"prettier": "^3.3.3",
 		"tsup": "^8.2.4",
@@ -57,7 +57,7 @@
 	},
 	"peerDependencies": {
 		"@typescript-eslint/parser": "^8.46.2",
-		"eslint": "^9.9.0",
+		"eslint": "^9.0.0",
 		"typescript": "^5.5.4"
 	}
 }
