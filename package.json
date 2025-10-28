@@ -1,7 +1,7 @@
 {
 	"name": "eslint-plugin-directives",
 	"description": "An ESLint plugin for js/ts directives",
-	"version": "0.0.0",
+	"version": "0.0.1",
 	"author": "StyleShit",
 	"license": "MIT",
 	"repository": {
