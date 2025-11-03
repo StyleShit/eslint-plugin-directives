@@ -58,7 +58,7 @@
 		"vitest": "^2.0.5"
 	},
 	"dependencies": {
-		"@eslint/core": "^0.13.0",
+		"@eslint/core": "^0.17.0",
 		"@typescript-eslint/utils": "^8.46.2"
 	},
 	"peerDependencies": {
